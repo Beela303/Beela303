@@ -98,7 +98,7 @@
 
 ## 🔗 Connect with Me
 <p align="center">
-  <a href="https://linkedin.com/in/nabilaabubakar ">
+  <a href="https://linkedin.com/in/beela303 ">
     <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" />
   </a>&nbsp;&nbsp;
   <a href="https://x.com/beela303">
